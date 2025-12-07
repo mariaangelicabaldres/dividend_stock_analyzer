@@ -1,0 +1,188 @@
+# =============================================================================
+# DIVIDEND STOCK ANALYZER - .gitignore
+# =============================================================================
+# Version: 1.0.0
+# Last Updated: December 7, 2024
+#
+# This .gitignore is configured to:
+# ✅ Keep: Project structure, notebooks, sample reports, visualizations
+# ❌ Ignore: Python cache, virtual env, IDE files, system files, raw data CSVs
+# =============================================================================
+
+# ---------------------------
+# PYTHON & JUPYTER
+# ---------------------------
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python environment files
+.python-version
+
+# ---------------------------
+# VIRTUAL ENVIRONMENTS
+# ---------------------------
+# Do NOT upload virtual environments (large and system-specific)
+.venv/
+env/
+ENV/
+venv/
+virtualenv/
+.conda/
+
+# ---------------------------
+# IDE & EDITOR FILES
+# ---------------------------
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ---------------------------
+# MAC OS SYSTEM FILES
+# ---------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ---------------------------
+# WINDOWS SYSTEM FILES
+# ---------------------------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---------------------------
+# RAW DATA FILES
+# ---------------------------
+# Ignore all raw CSV data files (they're large and can be re-downloaded)
+data/*.csv
+data/**/*.csv
+
+# Exception: Keep example data structure (if you have any README files)
+!data/README.md
+
+# ---------------------------
+# ANALYSIS OUTPUT FILES
+# ---------------------------
+# Ignore all analysis output CSVs (generated files, can be reproduced)
+outputs/*.csv
+outputs/**/*.csv
+
+# Exception: Keep the folder structure
+!outputs/README.md
+!outputs/.gitkeep
+
+# ---------------------------
+# VISUALIZATIONS
+# ---------------------------
+# Keep sample visualizations for portfolio showcase
+# But ignore individual stock visualizations (too many files)
+visualizations/*_*.png
+
+# Keep important summary visualizations
+!visualizations/SMA_Flowchart_v1.png
+!visualizations/BERKSHIRE_HATHAWAY_PORTFOLIO.png
+!visualizations/README.md
+
+# ---------------------------
+# STOCK REPORTS
+# ---------------------------
+# Keep sample reports (showcase project outputs)
+# These are your portfolio pieces - DO upload them
+# stock_reports/*.docx
+
+# If reports get too large (>100MB total), uncomment line above to ignore
+
+# ---------------------------
+# TESTS & DEVELOPMENT
+# ---------------------------
+# Keep test folder structure but ignore test outputs
+tests/__pycache__/
+tests/*.pyc
+tests/.pytest_cache/
+tests/test_outputs/
+
+# ---------------------------
+# MODULES
+# ---------------------------
+# Keep custom modules (this is your code)
+# But ignore any compiled Python files
+modules/__pycache__/
+modules/*.pyc
+
+# ---------------------------
+# REPORTS & SCRIPTS
+# ---------------------------
+# Keep these folders - they contain important code/documentation
+# reports/
+# scripts/
+
+# ---------------------------
+# TEMPORARY & LOG FILES
+# ---------------------------
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+
+# ---------------------------
+# ENVIRONMENT & SECRETS
+# ---------------------------
+# Never commit sensitive information
+.env
+.env.local
+*.key
+*.pem
+config/secrets.yaml
+config/credentials.json
+
+# ---------------------------
+# LARGE FILES
+# ---------------------------
+# Ignore files larger than 100MB (GitHub limit)
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ---------------------------
+# DOCUMENTATION BUILD
+# ---------------------------
+# If you add Sphinx or other doc generators later
+docs/_build/
+docs/.doctrees/
+
+# ---------------------------
+# ADDITIONAL NOTES
+# ---------------------------
+# To check what will be committed: git status
+# To see ignored files: git status --ignored
+# To force add an ignored file: git add -f <filename>
